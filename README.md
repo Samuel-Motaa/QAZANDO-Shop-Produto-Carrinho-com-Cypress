@@ -1,6 +1,6 @@
 # QAZANDO Shop — Produto, Favoritos e Carrinho com Cypress
 
-Automação E2E do detalhe do produto, da lista de desejos e do carrinho do QAZANDO Shop com Cypress. Valida o produto Samsung C49J89 (R$ 1.000,00), as opções de tamanho, cor e quantidade, a adição ao carrinho, o total do carrinho e a exibição da wishlist. Cenários em Gherkin e Page Object.
+Automação E2E do detalhe do produto, da lista de desejos e do carrinho do QAZANDO Shop com Cypress. Valida o produto no valor de (R$ 1.000,00), as opções de tamanho, cor e quantidade, a adição ao carrinho, o total do carrinho e a exibição da wishlist. Cenários em Gherkin e Page Object.
 
 Site: https://www.automationpratice.com.br/product-details-two/21
 
